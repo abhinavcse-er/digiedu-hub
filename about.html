@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About - DigiEdu Hub</title>
+    <!-- FontAwesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Poppins', sans-serif;
+            background-color: #f9f9f9;
+            margin: 0;
+            padding: 0;
+            color: #333;
+        }
+        .container {
+            width: 90%;
+            max-width: 1200px;
+            margin: auto;
+            padding: 50px 0;
+            text-align: center;
+        }
+        h1 {
+            color: #4CAF50;
+            font-size: 2.5rem;
+            margin-bottom: 20px;
+            animation: fadeInDown 1s ease-in-out;
+        }
+        .about-info {
+            background-color: #fff;
+            padding: 40px;
+            border-radius: 12px;
+            box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+            max-width: 800px;
+            margin: auto;
+            animation: fadeInUp 1s ease-in-out;
+        }
+        .about-info p {
+            font-size: 18px;
+            line-height: 1.8;
+            margin: 20px 0;
+            color: #555;
+        }
+        .about-info h2 {
+            color: #4CAF50;
+            font-size: 2rem;
+            margin-bottom: 20px;
+            animation: fadeInLeft 1s ease-in-out;
+        }
+        .about-info ul {
+            list-style: none;
+            padding: 0;
+            margin: 20px 0;
+        }
+        .about-info ul li {
+            background: #f1f1f1;
+            margin: 10px 0;
+            padding: 15px;
+            border-radius: 8px;
+            font-size: 16px;
+            color: #333;
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+        .about-info ul li:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+        }
+        .footer {
+            text-align: center;
+            margin-top: 50px;
+            font-size: 14px;
+            color: #888;
+            padding: 20px;
+            background: rgba(0, 0, 0, 0.05);
+            border-radius: 8px;
+            animation: fadeIn 2s ease-in-out;
+        }
+        .footer a {
+            color: #4CAF50;
+            text-decoration: none;
+            transition: color 0.3s ease;
+        }
+        .footer a:hover {
+            color: #45a049;
+        }
+
+        /* Animations */
+        @keyframes fadeIn {
+            from { opacity: 0; }
+            to { opacity: 1; }
+        }
+        @keyframes fadeInDown {
+            from { opacity: 0; transform: translateY(-20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+        @keyframes fadeInUp {
+            from { opacity: 0; transform: translateY(20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+        @keyframes fadeInLeft {
+            from { opacity: 0; transform: translateX(-20px); }
+            to { opacity: 1; transform: translateX(0); }
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <h1>About DigiEdu Hub</h1>
+    <div class="about-info">
+        <h2>Welcome to DigiEdu Hub!</h2>
+        <p>DigiEdu Hub is an innovative e-learning platform designed specifically for diploma students. We aim to help students master essential skills through high-quality resources, providing a seamless and engaging online learning experience.</p>
+        
+        <h2>Our Mission</h2>
+        <p>Our mission is to empower students by providing them with the tools and knowledge they need to succeed in their academic and professional lives. With a wide range of courses, tutorials, and study materials, DigiEdu Hub is committed to creating a platform that fosters growth and learning for all diploma students.</p>
+        
+        <h2>Why Choose Us?</h2>
+        <ul>
+            <li>High-quality study materials and resources</li>
+            <li>Interactive tutorials and hands-on projects</li>
+            <li>Expert guidance and community support</li>
+            <li>Easy-to-navigate interface for a smooth learning experience</li>
+        </ul>
+        <p>Join us today and start your learning journey with DigiEdu Hub, where your success is our priority!</p>
+    </div>
+</div>
+
+<div class="footer">
+    <p>&copy; <span id="currentYear"></span> DigiEdu Hub | ABHINAV MISHRA CSE 4 SEM GP MOTIHARI | All Rights Reserved</p>
+    
+</div>
+
+<!-- JavaScript for Dynamic Footer -->
+<script>
+    // Update the current year dynamically
+    document.getElementById('currentYear').textContent = new Date().getFullYear();
+
+    // Add hover effect to social media icons
+    const socialLinks = document.querySelectorAll('.footer a');
+    socialLinks.forEach(link => {
+        link.addEventListener('mouseenter', () => {
+            link.style.transform = 'scale(1.2)';
+        });
+        link.addEventListener('mouseleave', () => {
+            link.style.transform = 'scale(1)';
+        });
+    });
+</script>
+
+</body>
+</html>

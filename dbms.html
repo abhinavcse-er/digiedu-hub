@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Database Management System - 4th Semester</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <style>
+        /* Global Styles */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Arial', sans-serif;
+            background: linear-gradient(135deg, #ff9a9e, #fad0c4);
+            color: #333;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            padding: 20px;
+        }
+
+        header {
+            background-color: #2a3a4a;
+            color: white;
+            width: 100%;
+            max-width: 800px;
+            text-align: center;
+            padding: 15px;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+            margin-bottom: 25px;
+            border-radius: 10px;
+            transition: transform 0.3s ease-in-out;
+        }
+
+        header:hover {
+            transform: scale(1.03);
+        }
+
+        header h1 {
+            font-size: 1.8rem;
+            margin-bottom: 8px;
+        }
+
+        .content-container {
+            width: 100%;
+            max-width: 800px;
+        }
+
+        .section {
+            background-color: #ffffff;
+            padding: 20px;
+            border-radius: 10px;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+            margin-bottom: 20px;
+            border-left: 4px solid #ff758c;
+            transition: transform 0.3s ease-in-out;
+        }
+
+        .section:hover {
+            transform: translateY(-3px);
+        }
+
+        .section h2 {
+            font-size: 1.5rem;
+            margin-bottom: 15px;
+            color: #2a3a4a;
+        }
+
+        .section ul {
+            list-style-type: none;
+        }
+
+        .section ul li {
+            font-size: 1rem;
+            margin: 10px 0;
+        }
+
+        .btn {
+            padding: 10px 15px;
+            background: linear-gradient(135deg, #ff758c, #ff7eb3);
+            color: white;
+            text-decoration: none;
+            border-radius: 5px;
+            transition: all 0.3s ease;
+            display: inline-block;
+            margin: 8px 0;
+            width: 100%;
+            text-align: center;
+            font-size: 0.95rem;
+        }
+
+        .btn:hover {
+            background: linear-gradient(135deg, #ff4e7a, #ff6b98);
+            transform: scale(1.02);
+        }
+
+        iframe {
+            width: 100%;
+            height: 200px;
+            border: none;
+            margin: 10px 0;
+            border-radius: 8px;
+        }
+
+        footer {
+            width: 100%;
+            background-color: #2a3a4a;
+            color: white;
+            text-align: center;
+            padding: 15px;
+            margin-top: 30px;
+            font-size: 0.9rem;
+            border-radius: 8px;
+        }
+
+        /* Mobile Responsive */
+        @media (max-width: 600px) {
+            body {
+                padding: 10px;
+            }
+
+            header h1 {
+                font-size: 1.4rem;
+            }
+
+            .section {
+                padding: 15px;
+            }
+
+            .section h2 {
+                font-size: 1.3rem;
+            }
+
+            .btn {
+                padding: 8px 12px;
+                font-size: 0.85rem;
+            }
+
+            iframe {
+                height: 180px;
+            }
+
+            footer {
+                font-size: 0.8rem;
+                padding: 10px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1><i class="fas fa-database"></i> DBMS - 4th Semester</h1>
+        <p>Resources and Materials</p>
+    </header>
+
+    <div class="content-container">
+        <!-- Lectures Section -->
+        <div class="section">
+            <h2><i class="fas fa-video"></i> Lectures</h2>
+            <ul>
+                <li>
+                    <a href="https://youtu.be/3EJlovevfcA" class="btn" target="_blank"><i class="fas fa-play"></i> Lecture 1 - DBMS Introduction</a>
+                    <iframe src="https://www.youtube.com/embed/3EJlovevfcA" title="Lecture 1 - DBMS Introduction"></iframe>
+                </li>
+                <li>
+                    <a href="https://youtu.be/ZtVw2iuFI2w" class="btn" target="_blank"><i class="fas fa-play"></i> Lecture 2 - Database Models</a>
+                    <iframe src="https://www.youtube.com/embed/ZtVw2iuFI2w" title="Lecture 2 - Database Models"></iframe>
+                </li>
+                <li>
+                    <h3><i class="fas fa-play-circle"></i> More Lectures</h3>
+                    <a href="https://www.youtube.com/watch?v=kBdlM6hNDAE&list=PLxCzCOWd7aiFAN6I8CuViBuCdJgiOkT2Y" class="btn" target="_blank"><i class="fas fa-external-link-alt"></i> Watch Full Playlist</a>
+                </li>
+            </ul>
+        </div>
+
+        <!-- Full SQL Course Section -->
+        <div class="section">
+            <h2><i class="fas fa-database"></i> Full SQL Course</h2>
+            <ul>
+                <li>
+                    <a href="https://youtu.be/hlGoQC332VM?si=OwSe8DbclD6vI5nj" class="btn" target="_blank"><i class="fas fa-code"></i> SQL Complete Course</a>
+                </li>
+            </ul>
+        </div>
+
+        <!-- One Shot Section -->
+        <div class="section">
+            <h2><i class="fas fa-bolt"></i> One Shot</h2>
+            <ul>
+                <li>
+                    <a href="https://youtu.be/YRnjGeQbsHQ?si=KrTptlZuSDJdoEqx" class="btn" target="_blank"><i class="fas fa-bolt"></i> One Shot - DBMS Overview</a>
+                </li>
+                <li>
+                    <a href="https://youtu.be/jzuzxEFoiss?si=XktXJlQGBOHWrDCi" class="btn" target="_blank"><i class="fas fa-bolt"></i> One Shot - DBMS Overview</a>
+                </li>
+            </ul>
+        </div>
+
+        <!-- MCQs Section -->
+        <div class="section">
+            <h2><i class="fas fa-question-circle"></i> MCQs</h2>
+            <ul>
+                <li><a href="https://drive.google.com/file/d/1nxlk0dxeo1X8MV6fP-xBxP5L2vqYvS7Z/view" class="btn" target="_blank"><i class="fas fa-file-alt"></i> Download MCQs</a></li>
+            </ul>
+        </div>
+
+        <!-- Previous Year Questions (PYQs) Section -->
+        <div class="section">
+            <h2><i class="fas fa-file-alt"></i> Previous Year Questions (PYQs)</h2>
+            <ul>
+                <li><a href="https://www.docsansar.com/file-preview/?v=aTJnSVNWTm5Fakh5M1picWZtQU9KQT09OjonvHkx7VKwpTET%2BaVFCvBS" class="btn" target="_blank"><i class="fas fa-download"></i> PYQs</a></li>
+            </ul>
+        </div>
+
+        <!-- Notes Section -->
+        <div class="section">
+            <h2><i class="fas fa-book"></i> Notes</h2>
+            <ul>
+                <li><a href="https://www.docsansar.com/file-preview/?v=N3hoVWtKZGxlMTQyYmZtd1hnMjlDdz09OjrFg%2Fojx7BpqwyMmaVxyhs0" class="btn" target="_blank"><i class="fas fa-download"></i> DBMS Notes</a></li>
+            </ul>
+        </div>
+
+        <!-- Extra PYQs Section -->
+        <div class="section">
+            <h2><i class="fas fa-folder"></i> Extra PYQs</h2>
+            <ul>
+                <li><a href="https://drive.google.com/file/d/1BlbVid42U4XKsAiaki52Hy7fqBgRY10j/view" class="btn" target="_blank"><i class="fas fa-folder-open"></i> Extra PYQs</a></li>
+            </ul>
+        </div>
+    </div>
+
+    <footer>
+        <p>&copy; 2025 DigiEdu Hub | ABHINAV MISHRA CSE 4 SEM GP MOTIHARI | All Rights Reserved</p>
+    </footer>
+
+</body>
+</html>

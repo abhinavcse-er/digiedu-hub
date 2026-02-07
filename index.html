@@ -1,0 +1,359 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="google-site-verification" content="googleb019654754b6da83.html" />
+
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <meta name="description" content="DigiEdu Hub is an e-learning platform for diploma students offering quality content and real-world projects."/>
+  <meta name="keywords" content="e-learning, DigiEdu Hub, diploma courses, online education, tech skills, Abhinav Mishra"/>
+  <meta name="author" content="Abhinav Mishra"/>
+  <meta name="robots" content="index, follow"/>
+  <meta name="theme-color" content="#4f46e5" />
+
+  <!-- Open Graph Meta Tags -->
+  <meta property="og:title" content="DigiEdu Hub | Learn Tech Skills for Your Future" />
+  <meta property="og:description" content="Interactive lessons, hands-on projects, and real-world tech skills for diploma students." />
+  <meta property="og:image" content="https://cdni.iconscout.com/illustration/premium/thumb/study-and-learning-5626901-4692915.png" />
+  <meta property="og:url" content="https://yourwebsite.com/" />
+  <meta name="twitter:card" content="summary_large_image" />
+
+  <title>DigiEdu Hub | Learn Tech Skills for Your Future</title>
+
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap" rel="stylesheet"/>
+
+  <!-- FontAwesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css"/>
+
+  <!-- Favicon -->
+  <link rel="icon" href="favicon.ico" type="image/x-icon" />
+
+  <style>
+    html {
+      scroll-behavior: smooth;
+    }
+    body {
+      font-family: 'Inter', sans-serif;
+      margin: 0;
+      padding: 0;
+      background: #fff;
+      color: #333;
+      transition: background 0.3s, color 0.3s;
+    }
+    body.dark-mode {
+      background: #121212;
+      color: #eee;
+    }
+    .nav-container {
+      background: #4f46e5;
+      color: #fff;
+      padding: 1rem;
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+    }
+    .navbar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      max-width: 1200px;
+      margin: 0 auto;
+      flex-wrap: wrap;
+    }
+    .logo {
+      font-size: 1.5rem;
+      font-weight: bold;
+    }
+    .menu-toggle {
+      display: none;
+      background: none;
+      border: none;
+      font-size: 1.5rem;
+      color: #fff;
+      cursor: pointer;
+    }
+    .navbar ul {
+      list-style: none;
+      display: flex;
+      gap: 1rem;
+    }
+    .navbar a {
+      text-decoration: none;
+      color: #fff;
+      font-weight: 500;
+    }
+    .navbar a:hover {
+      text-decoration: underline;
+    }
+    .theme-toggle {
+      background: none;
+      border: none;
+      color: #fff;
+      font-size: 1.2rem;
+      cursor: pointer;
+    }
+    .hero {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: center;
+      padding: 2rem;
+      background: #eef2ff;
+      animation: fadeIn 1.5s ease-in-out;
+    }
+    body.dark-mode .hero {
+      background: #1e1e2f;
+    }
+    .hero-content {
+      max-width: 500px;
+      padding: 1rem;
+      animation: slideInLeft 1s ease-out;
+    }
+    .hero-title {
+      font-size: 2.5rem;
+      margin-bottom: 0.5rem;
+    }
+    .highlight {
+      color: #4f46e5;
+    }
+    .hero-subtitle, .hero-desc {
+      margin: 0.5rem 0;
+    }
+    .btn {
+      display: inline-block;
+      margin-top: 1rem;
+      padding: 0.75rem 1.5rem;
+      background: #4f46e5;
+      color: white;
+      text-decoration: none;
+      border-radius: 5px;
+      transition: background 0.3s, transform 0.3s;
+    }
+    .btn:hover {
+      background: #4338ca;
+      transform: scale(1.05);
+    }
+    .hero-image img {
+      width: 100%;
+      max-width: 400px;
+      animation: float 6s ease-in-out infinite;
+    }
+    @keyframes float {
+      0% { transform: translateY(0px); }
+      50% { transform: translateY(-10px); }
+      100% { transform: translateY(0px); }
+    }
+    @keyframes fadeIn {
+      from { opacity: 0; }
+      to { opacity: 1; }
+    }
+    @keyframes slideInLeft {
+      from { transform: translateX(-100px); opacity: 0; }
+      to { transform: translateX(0); opacity: 1; }
+    }
+    .testimonials {
+      text-align: center;
+      padding: 3rem 1rem;
+      animation: fadeIn 1.5s ease-in-out;
+    }
+    .testimonial-container {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 2rem;
+      margin-top: 2rem;
+    }
+    .testimonial {
+      background: #f0f0f0;
+      padding: 1rem;
+      border-radius: 1rem;
+      max-width: 300px;
+      transition: transform 0.3s;
+    }
+    .testimonial:hover {
+      transform: translateY(-5px);
+    }
+    body.dark-mode .testimonial {
+      background: #2a2a40;
+    }
+    .testimonial img {
+      width: 80px;
+      height: 80px;
+      border-radius: 50%;
+      margin-bottom: 1rem;
+    }
+    .courses {
+      padding: 3rem 1rem;
+      text-align: center;
+      animation: fadeIn 1.5s ease-in-out;
+    }
+    .course-card-container {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 2rem;
+      margin-top: 2rem;
+    }
+    .course-card {
+      background: #f9f9f9;
+      padding: 1.5rem;
+      border-radius: 1.5rem;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+      width: 280px;
+      transition: transform 0.3s, box-shadow 0.3s;
+    }
+    body.dark-mode .course-card {
+      background: #2e2e44;
+    }
+    .course-card:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 8px 18px rgba(0,0,0,0.2);
+    }
+    .course-card img {
+      width: 60px;
+      margin-bottom: 1rem;
+    }
+    .course-card h3 {
+      margin: 0.5rem 0;
+    }
+    .course-card p {
+      font-size: 0.95rem;
+      color: #555;
+    }
+    body.dark-mode .course-card p {
+      color: #ccc;
+    }
+    .credits {
+      text-align: center;
+      padding: 1rem;
+      background: #4f46e5;
+      color: #fff;
+    }
+    @media (max-width: 768px) {
+      .navbar ul {
+        display: none;
+        flex-direction: column;
+        width: 100%;
+        background: #4f46e5;
+        margin-top: 1rem;
+      }
+      .navbar ul.show {
+        display: flex;
+      }
+      .menu-toggle {
+        display: block;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header class="nav-container">
+    <nav class="navbar">
+      <div class="logo">DigiEdu Hub</div>
+      <button class="menu-toggle" onclick="toggleMenu()">
+        <i class="fas fa-bars"></i>
+      </button>
+      <ul id="nav-links">
+        <li><a href="home.html"><i class="fas fa-home"></i> Home</a></li>
+        <li><a href="home.html"><i class="fas fa-book-open"></i> Courses</a></li>
+        <li><a href="about.html"><i class="fas fa-info-circle"></i> About</a></li>
+        <li><a href="contact.html"><i class="fas fa-envelope"></i> Contact</a></li>
+      </ul>
+      <button class="theme-toggle" onclick="toggleTheme()">
+        <i class="fas fa-moon" id="theme-icon"></i>
+      </button>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-content">
+        <h1 class="hero-title">Welcome to <span class="highlight">DigiEdu Hub</span></h1>
+        <p class="hero-subtitle">Empowering Diploma Students to Master Real-World Tech Skills</p>
+        <p class="hero-desc">Interactive lessons, hands-on projects, and expert-curated content—all in one place.</p>
+        <a href="home.html" class="btn">🚀 Start Learning</a>
+      </div>
+      <div class="hero-image">
+        <img src="data:image/jpeg;base64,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" alt="Learning illustration" />
+      </div>
+    </section>
+
+    <section class="testimonials">
+      <h2>What Our Learners Say</h2>
+      <div class="testimonial-container">
+        <div class="testimonial">
+          <img src="https://api.dicebear.com/7.x/thumbs/svg?seed=Aryan" alt="user1">
+          <p>"DigiEdu Hub made learning so fun and interactive! The projects helped me understand the concepts deeply."</p>
+          <h4>Aryan Kumar</h4>
+          <span>2nd Year Diploma Student</span>
+        </div>
+        <div class="testimonial">
+          <img src="https://api.dicebear.com/7.x/thumbs/svg?seed=Aman" alt="user2">
+          <p>"Great platform for diploma students. The hands-on approach and explanations are top-notch!"</p>
+          <h4>Aman Diwedi</h4>
+          <span>Web Development Enthusiast</span>
+        </div>
+        <div class="testimonial">
+          <img src="https://api.dicebear.com/7.x/thumbs/svg?seed=Mohit" alt="user3">
+          <p>"From zero to confident coder in just weeks. Highly recommend DigiEdu Hub for serious learners!"</p>
+          <h4>Mohit Sharma</h4>
+          <span>Final Year CS Student</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="courses">
+      <h2>Explore Our Top Courses</h2>
+      <div class="course-card-container">
+        <div class="course-card">
+          <img src="https://img.icons8.com/color/96/000000/code.png" alt="Course Icon">
+          <h3>Web Development</h3>
+          <p>Learn HTML, CSS, JavaScript and build modern websites from scratch.</p>
+          <a href="operating-system.html" class="btn">Enroll Now</a>
+        </div>
+        <div class="course-card">
+          <img src="https://img.icons8.com/fluency/96/000000/database.png" alt="Course Icon">
+          <h3>Database Management</h3>
+          <p>Master MySQL, queries, joins, and manage real-world data efficiently.</p>
+          <a href="dbms.html" class="btn">Start Learning</a>
+        </div>
+        <div class="course-card">
+          <img src="https://img.icons8.com/color/96/000000/python.png" alt="Course Icon">
+          <h3>Python Programming</h3>
+          <p>Get hands-on with Python fundamentals, logic building, and automation.</p>
+          <a href="python.html" class="btn">Begin Now</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="credits">
+    <p>Created by Abhinav Kumar, 4th Sem, GP Motihari</p>
+  </footer>
+
+  <script>
+    function toggleTheme() {
+      const body = document.body;
+      const icon = document.getElementById('theme-icon');
+      const isDark = body.classList.toggle('dark-mode');
+      icon.classList.replace(isDark ? 'fa-moon' : 'fa-sun', isDark ? 'fa-sun' : 'fa-moon');
+      localStorage.setItem('theme', isDark ? 'dark' : 'light');
+    }
+
+    function toggleMenu() {
+      const navLinks = document.getElementById('nav-links');
+      navLinks.classList.toggle('show');
+    }
+
+    window.onload = () => {
+      const savedTheme = localStorage.getItem('theme');
+      const icon = document.getElementById('theme-icon');
+      if (savedTheme === 'dark') {
+        document.body.classList.add('dark-mode');
+        icon.classList.replace('fa-moon', 'fa-sun');
+      }
+    };
+  </script>
+</body>
+</html>

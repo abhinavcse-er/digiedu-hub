@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>4th Semester Dashboard - All Branches</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body {
+            font-family: 'Arial', sans-serif;
+            background: linear-gradient(135deg, #667eea, #764ba2);
+            color: #fff;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            min-height: 100vh;
+            padding-top: 80px; /* Adjusted for fixed header */
+        }
+        header {
+            background-color: #1f2937;
+            color: white;
+            width: 100%;
+            text-align: center;
+            padding: 20px;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+            position: fixed;
+            top: 0;
+            left: 0;
+            z-index: 1000;
+            height: 80px; /* Defined height */
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+        }
+        .dashboard {
+            width: 100%;
+            max-width: 1200px;
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+            padding: 20px;
+        }
+        .dashboard-item {
+            background: rgba(255, 255, 255, 0.2);
+            padding: 20px;
+            border-radius: 10px;
+            text-align: center;
+            backdrop-filter: blur(10px);
+            transition: transform 0.3s, box-shadow 0.3s;
+        }
+        .dashboard-item:hover {
+            transform: scale(1.05);
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+        }
+        .dashboard-item i {
+            font-size: 3rem;
+            margin-bottom: 10px;
+        }
+        .btn {
+            display: inline-block;
+            padding: 10px 20px;
+            background-color: #3498db;
+            color: white;
+            text-decoration: none;
+            border-radius: 5px;
+            transition: background 0.3s;
+        }
+        .btn:hover {
+            background: #2980b9;
+        }
+        footer {
+            width: 100%;
+            background: #1f2937;
+            color: white;
+            text-align: center;
+            padding: 10px;
+            margin-top: auto;
+            position: fixed;
+            bottom: 0;
+            left: 0;
+        }
+        @media (max-width: 768px) {
+            body {
+                padding-top: 100px; /* More padding for smaller screens */
+            }
+            .dashboard {
+                grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>4th Semester Dashboard - All Branches</h1>
+        <p>Select Your Branch to Explore Resources</p>
+    </header>
+    <div class="dashboard">
+        <div class="dashboard-item">
+            <i class="fas fa-laptop-code"></i>
+            <h3>Computer Science & Engineering</h3>
+            <p>Lectures, Notes, MCQs, PYQs</p>
+            <a href="INDEX2.html" class="btn">Explore CSE</a>
+        </div>
+        <div class="dashboard-item">
+            <i class="fas fa-cogs"></i>
+            <h3>Mechanical Engineering</h3>
+            <p>Lectures, Notes, MCQs, PYQs</p>
+            <a href="mechanical.html" class="btn">Explore ME</a>
+        </div>
+        <div class="dashboard-item">
+            <i class="fas fa-building"></i>
+            <h3>Civil Engineering</h3>
+            <p>Lectures, Notes, MCQs, PYQs</p>
+            <a href="civil.html" class="btn">Explore CE</a>
+        </div>
+        <div class="dashboard-item">
+            <i class="fas fa-bolt"></i>
+            <h3>Electrical Engineering</h3>
+            <p>Lectures, Notes, MCQs, PYQs</p>
+            <a href="comingsoon.html" class="btn">Explore EE</a>
+        </div>
+        <div class="dashboard-item">
+            <i class="fas fa-microchip"></i>
+            <h3>Electronics Engineering</h3>
+            <p>Lectures, Notes, MCQs, PYQs</p>
+            <a href="comingsoon.html" class="btn">Explore EC</a>
+        </div>
+    </div>
+    <footer>
+        <p>&copy; <span id="year"></span> DIGIEdu Hub | ABHINAV MISHRA CSE 4 SEM GP MOTIHARI</p>
+    </footer>
+    <script>
+        document.getElementById("year").textContent = new Date().getFullYear();
+    </script>
+</body>
+</html>

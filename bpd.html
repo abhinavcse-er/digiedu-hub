@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Building Planning and Drawing - Civil - 4th Semester</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body {
+            font-family: 'Arial', sans-serif;
+            background: linear-gradient(135deg, #a8c0d6, #8f9bb3);
+            color: #333;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            padding: 20px;
+        }
+        header {
+            background-color: #2a3a4a;
+            color: white;
+            width: 100%;
+            text-align: center;
+            padding: 20px;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+            margin-bottom: 20px;
+            border-radius: 10px;
+            transition: transform 0.3s ease-in-out;
+        }
+        header:hover {
+            transform: scale(1.05);
+        }
+        header h1 {
+            font-size: 2rem;
+        }
+        .content-container {
+            width: 100%;
+            max-width: 1200px;
+            display: flex;
+            flex-direction: column;
+            gap: 20px;
+        }
+        .section {
+            background-color: #ffffff;
+            padding: 20px;
+            border-radius: 10px;
+            box-shadow: 0 6px 20px rgba(0, 0, 0, 0.1);
+            border-left: 5px solid #3498db;
+            transition: transform 0.3s ease-in-out;
+        }
+        .section:hover {
+            transform: translateY(-5px);
+        }
+        .section h2 {
+            font-size: 1.5rem;
+            margin-bottom: 15px;
+        }
+        .btn {
+            padding: 10px 15px;
+            background: linear-gradient(135deg, #3498db, #2a7ab0);
+            color: white;
+            text-decoration: none;
+            border-radius: 5px;
+            transition: background 0.3s, transform 0.2s;
+            display: inline-block;
+            margin-top: 10px;
+        }
+        .btn:hover {
+            background: linear-gradient(135deg, #2a7ab0, #1e5f8a);
+            transform: scale(1.05);
+        }
+        iframe {
+            width: 100%;
+            height: 300px;
+            border: none;
+            margin-top: 10px;
+            margin-bottom: 20px;
+        }
+        @media (max-width: 768px) {
+            header h1 {
+                font-size: 1.5rem;
+            }
+            .btn {
+                padding: 8px 12px;
+                font-size: 0.9rem;
+            }
+            iframe {
+                height: 200px;
+            }
+        }
+        footer {
+            width: 100%;
+            background-color: #2a3a4a;
+            color: white;
+            text-align: center;
+            padding: 10px;
+            margin-top: 20px;
+            font-size: 0.9rem;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1><i class="fas fa-building"></i> Building Planning and Drawing - Civil - 4th Semester</h1>
+        <p>Resources and Materials</p>
+    </header>
+
+    <div class="content-container">
+        <div class="section">
+            <h2><i class="fas fa-video"></i> Lectures</h2>
+            <iframe src="https://www.youtube.com/embed/_uNvvZngh8g" title="Lecture 1"></iframe>
+            <iframe src="https://www.youtube.com/embed/EDSW1R_Ab7Q" title="Lecture 2"></iframe>
+            <a href="https://youtube.com/playlist?list=PLFe9iOZ1HkC534PvKGcKgn4nZz0hjdB15" class="btn">More Lectures</a>
+        </div>
+
+        <div class="section one-shot">
+            <h2><i class="fas fa-bolt"></i> One Shot</h2>
+            <iframe src="https://www.youtube.com/embed/videoseries?list=PLAhtOl5kcFk2sgnaaZQaTfqEpd3G5iY6B" title="One Shot Lecture"></iframe>
+        </div>
+
+        <div class="section">
+            <h2><i class="fas fa-file-alt"></i> Notes</h2>
+            <a href="https://www.slideshare.net/slideshow/bpd-unit-1-to-6-pptpptx/264818474" class="btn">Download Notes</a>
+        </div>
+
+        <div class="section">
+            <h2><i class="fas fa-list"></i> MCQs</h2>
+            <a href="https://drive.google.com/file/d/1VYffnjTcENaR5rWvP7GAaoN-LGW676XD/view" class="btn">Download MCQs</a>
+        </div>
+
+        <div class="section">
+            <h2><i class="fas fa-scroll"></i> Previous Year Questions (PYQs)</h2>
+            <a href="https://sbteexam.blogspot.com/p/sbte-diploma-civil-engg-exam-paper-4th.html" class="btn">View PYQs</a>
+        </div>
+    </div>
+
+    <footer>
+        <p>&copy; 2025 DigiEdu Hub ABHINAV MISHRA CSE 4 SEM GP MOTIHARI | All Rights Reserved</p>
+    </footer>
+</body>
+</html>

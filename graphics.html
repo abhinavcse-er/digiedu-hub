@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Computer Graphics - 4th Semester</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <style>
+        /* Global Styles */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Arial', sans-serif;
+            background: linear-gradient(135deg, #a8c0d6, #8f9bb3);
+            color: #333;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            padding: 20px;
+        }
+
+        header {
+            background-color: #2a3a4a;
+            color: white;
+            width: 100%;
+            max-width: 800px;
+            text-align: center;
+            padding: 15px;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+            margin-bottom: 20px;
+            border-radius: 10px;
+            transition: transform 0.3s ease-in-out;
+        }
+
+        header:hover {
+            transform: scale(1.05);
+        }
+
+        header h1 {
+            font-size: 1.8rem;
+        }
+
+        .content-container {
+            width: 100%;
+            max-width: 800px;
+        }
+
+        .section {
+            background-color: #ffffff;
+            padding: 20px;
+            border-radius: 10px;
+            box-shadow: 0 6px 20px rgba(0, 0, 0, 0.1);
+            margin-bottom: 20px;
+            border-left: 5px solid #3498db;
+            transition: transform 0.3s ease-in-out;
+        }
+
+        .section:hover {
+            transform: translateY(-5px);
+        }
+
+        .section h2 {
+            font-size: 1.5rem;
+            margin-bottom: 15px;
+        }
+
+        .section ul {
+            list-style-type: none;
+        }
+
+        .section ul li {
+            font-size: 1rem;
+            margin: 10px 0;
+        }
+
+        .btn {
+            padding: 10px 15px;
+            background: linear-gradient(135deg, #3498db, #2a7ab0);
+            color: white;
+            text-decoration: none;
+            border-radius: 5px;
+            transition: background 0.3s, transform 0.2s;
+            display: inline-block;
+            margin-top: 10px;
+            box-shadow: 3px 3px 10px rgba(0, 0, 0, 0.2);
+            font-size: 0.9rem;
+        }
+
+        .btn:hover {
+            background: linear-gradient(135deg, #2a7ab0, #1e5f8a);
+            transform: scale(1.05);
+        }
+
+        iframe {
+            width: 100%;
+            height: 200px;
+            border: none;
+            margin-top: 10px;
+            margin-bottom: 15px;
+        }
+
+        footer {
+            width: 100%;
+            background-color: #2a3a4a;
+            color: white;
+            text-align: center;
+            padding: 10px;
+            margin-top: 20px;
+            font-size: 0.9rem;
+        }
+
+        /* Media Queries for Mobile Screens */
+        @media (max-width: 600px) {
+            body {
+                padding: 10px;
+            }
+
+            header h1 {
+                font-size: 1.5rem;
+            }
+
+            .section h2 {
+                font-size: 1.3rem;
+            }
+
+            .section ul li {
+                font-size: 0.9rem;
+            }
+
+            .btn {
+                padding: 8px 12px;
+                font-size: 0.8rem;
+            }
+
+            iframe {
+                height: 150px;
+            }
+
+            footer {
+                font-size: 0.8rem;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1><i class="fas fa-paint-brush"></i> Computer Graphics - 4th Semester</h1>
+        <p>Resources and Materials</p>
+    </header>
+
+    <div class="content-container">
+        <!-- Lectures Section -->
+        <div class="section">
+            <h2><i class="fas fa-video"></i> Lectures</h2>
+            <ul>
+                <li>
+                    <a href="https://www.youtube.com/watch?v=65cW4Zz5WUM" class="btn" target="_blank"><i class="fas fa-play"></i> Lecture 1</a>
+                    <iframe src="https://www.youtube.com/embed/65cW4Zz5WUM" title="Lecture 1"></iframe>
+                </li>
+                <li>
+                    <a href="https://www.youtube.com/watch?v=Mb_ox5ffETY" class="btn" target="_blank"><i class="fas fa-play"></i> Lecture 2</a>
+                    <iframe src="https://www.youtube.com/embed/Mb_ox5ffETY" title="Lecture 2"></iframe>
+                </li>
+                <li>
+                    <h3><i class="fas fa-play-circle"></i> More Lectures</h3>
+                    <a href="https://youtube.com/playlist?list=PLJIH7wkUEF5YeX_kggNX7bMLNhLlSivAm&si=1_eDcFAR2czU6BdH" class="btn" target="_blank"><i class="fas fa-external-link-alt"></i> Playlist 1</a>
+                    <a href="https://youtube.com/playlist?list=PLrjkTql3jnm9cY0ijEyr2fPdwnH-0t8EY&si=y8xKE5p-C84nUwJi" class="btn" target="_blank"><i class="fas fa-external-link-alt"></i> Playlist 2</a>
+                </li>
+            </ul>
+        </div>
+
+        <!-- Full Computer Graphics Playlist Section -->
+        <div class="section">
+            <h2><i class="fas fa-list"></i> Full Computer Graphics Playlist</h2>
+            <ul>
+                <li>
+                    <a href="https://youtube.com/playlist?list=PLYwpaL_SFmcAtxMe7ahYC4ZYjQHun_b-T&si=707HA2fQEiEQqed-" class="btn" target="_blank"><i class="fas fa-external-link-alt"></i> Full Playlist</a>
+                </li>
+            </ul>
+        </div>
+
+        <!-- One-Shot Section -->
+        <div class="section">
+            <h2><i class="fas fa-bolt"></i> One-Shot</h2>
+            <ul>
+                <li>
+                    <a href="https://youtube.com/playlist?list=PL4yL5rqgtVtq1NSGGz8ugZHV9PVk8xvQI&si=8tZtAdka5nt8UmQe" class="btn" target="_blank"><i class="fas fa-play"></i> One-Shot Playlist</a>
+                </li>
+            </ul>
+        </div>
+
+        <!-- Notes Section -->
+        <div class="section">
+            <h2><i class="fas fa-book"></i> Notes</h2>
+            <ul>
+                <li><a href="https://www.docsansar.com/file-preview/?v=T0FlNTNuM1cyM016akhSMHN0UHhNdz09Ojq25dJl3%2FAmb7VBmWhabDlZ" class="btn" target="_blank"><i class="fas fa-download"></i> Notes</a></li>
+            </ul>
+        </div>
+
+        <!-- MCQs Section -->
+        <div class="section">
+            <h2><i class="fas fa-question-circle"></i> MCQs</h2>
+            <ul>
+                <li><a href="https://drive.google.com/file/d/1jpna3QDSCY1sroJ47DpKGBLfFzoSYp8a/view" class="btn" target="_blank"><i class="fas fa-file-alt"></i> MCQs</a></li>
+            </ul>
+        </div>
+
+        <!-- Previous Year Questions (PYQs) Section -->
+        <div class="section">
+            <h2><i class="fas fa-file-alt"></i> Previous Year Questions (PYQs)</h2>
+            <ul>
+                <li><a href="https://www.docsansar.com/file-preview/?v=MjRRbUNWUmZzZGMwMlNMQi9EcXlqUT09OjoQ2KsOVt%2FScRP8qurPnXPC" class="btn" target="_blank"><i class="fas fa-download"></i> PYQs</a></li>
+            </ul>
+        </div>
+
+        <!-- Extra PYQs Section -->
+        <div class="section">
+            <h2><i class="fas fa-folder"></i> Extra PYQs</h2>
+            <ul>
+                <li><a href="https://docs.google.com/document/d/1DuG1Uyxr8yYBVz_RbRvGhDoaJMRcHvg5ZjWNvQMtxGI/edit?tab=t.0" class="btn" target="_blank"><i class="fas fa-folder-open"></i> Extra PYQs</a></li>
+            </ul>
+        </div>
+    </div>
+
+    <footer>
+        <p>&copy; 2025 DigiEdu Hub | ABHINAV MISHRA CSE 4 SEM GP MOTIHARI | All Rights Reserved</p>
+    </footer>
+
+</body>
+</html>

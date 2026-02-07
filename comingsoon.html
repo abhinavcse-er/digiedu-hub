@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Coming Soon</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Arial', sans-serif;
+            background: linear-gradient(135deg, #ff9a9e, #fad0c4);
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            text-align: center;
+        }
+
+        h1 {
+            font-size: 2.5rem;
+            color: #fff;
+            margin-bottom: 20px;
+            animation: fadeIn 2s ease-in-out;
+        }
+
+        .countdown {
+            font-size: 1.5rem;
+            background: #fff;
+            padding: 15px 30px;
+            border-radius: 10px;
+            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+            animation: bounce 1.5s infinite alternate;
+        }
+
+        .envelope-container {
+            perspective: 1000px;
+            margin-top: 30px;
+        }
+
+        .envelope {
+            width: 250px;
+            height: 150px;
+            position: relative;
+            transform-style: preserve-3d;
+            transition: transform 1s;
+            cursor: pointer;
+        }
+
+        .envelope:hover {
+            transform: rotateY(180deg);
+        }
+
+        .message {
+            width: 100%;
+            height: 100%;
+            background: #fff;
+            position: absolute;
+            border-radius: 10px;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            font-size: 1rem;
+            font-weight: bold;
+            color: #333;
+            text-align: center;
+            padding: 10px;
+            backface-visibility: hidden;
+            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+        }
+
+        .message.front {
+            background: #ffcc5c;
+        }
+
+        .message.back {
+            background: #ff6f61;
+            transform: rotateY(180deg);
+            color: #fff;
+        }
+
+        footer {
+            margin-top: 50px;
+            color: #fff;
+            font-size: 1rem;
+        }
+
+        @keyframes bounce {
+            from {
+                transform: translateY(0);
+            }
+            to {
+                transform: translateY(-10px);
+            }
+        }
+
+        @keyframes fadeIn {
+            from {
+                opacity: 0;
+            }
+            to {
+                opacity: 1;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <h1>🚀 We Are Coming Soon in <span id="timer">15 Days</span> 🚀</h1>
+    <div class="countdown">We are working hard to get everything ready! ⏳</div>
+
+    <div class="envelope-container">
+        <div class="envelope">
+            <div class="message front">
+                📩 <b>We are working hard to get all the content and resources ready for you as soon as possible!</b>
+            </div>
+            <div class="message back">
+                📩 <b>हम आपके लिए सभी संसाधनों को जल्द से जल्द उपलब्ध कराने के लिए कड़ी मेहनत कर रहे हैं!</b>
+            </div>
+        </div>
+    </div>
+
+    <footer>
+        <p>&copy; 2025 DIGIEdu Hub | ABHINAV MISHRA CSE 4 SEM GP MOTIHARI </p>
+    </footer>
+
+    <script>
+        // Countdown Timer (15 Days)
+        function startCountdown() {
+            const targetDate = new Date();
+            targetDate.setDate(targetDate.getDate() + 15);
+
+            function updateTimer() {
+                const now = new Date();
+                const timeLeft = targetDate - now;
+
+                if (timeLeft <= 0) {
+                    document.getElementById("timer").innerHTML = "We're Live! 🎉";
+                    return;
+                }
+
+                const days = Math.floor(timeLeft / (1000 * 60 * 60 * 24));
+                const hours = Math.floor((timeLeft % (1000 * 60 * 60 * 24)) / (1000 * 60 * 60));
+                const minutes = Math.floor((timeLeft % (1000 * 60 * 60)) / (1000 * 60));
+                const seconds = Math.floor((timeLeft % (1000 * 60)) / 1000);
+
+                document.getElementById("timer").innerHTML = `${days} Days ${hours}h ${minutes}m ${seconds}s`;
+            }
+
+            setInterval(updateTimer, 1000);
+        }
+
+        startCountdown();
+    </script>
+
+</body>
+</html>

@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Python Programming - 4th Semester</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <style>
+        /* Global Styles */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Arial', sans-serif;
+            background: linear-gradient(135deg, #a8c0d6, #8f9bb3);
+            color: #333;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            padding: 20px;
+        }
+
+        header {
+            background-color: #2a3a4a;
+            color: white;
+            width: 95%;
+            max-width: 800px;
+            text-align: center;
+            padding: 15px;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+            margin-bottom: 25px;
+            border-radius: 10px;
+            transition: transform 0.3s ease-in-out;
+        }
+
+        header:hover {
+            transform: scale(1.02);
+        }
+
+        header h1 {
+            font-size: 1.8rem;
+        }
+
+        .content-container {
+            width: 95%;
+            max-width: 800px;
+        }
+
+        .section {
+            background-color: #ffffff;
+            padding: 20px;
+            border-radius: 10px;
+            box-shadow: 0 6px 20px rgba(0, 0, 0, 0.1);
+            margin-bottom: 20px;
+            border-left: 5px solid #34db74;
+            transition: transform 0.3s ease-in-out;
+        }
+
+        .section:hover {
+            transform: translateY(-3px);
+        }
+
+        .section h2 {
+            font-size: 1.4rem;
+            margin-bottom: 15px;
+            color: #2a3a4a;
+        }
+
+        .section ul {
+            list-style-type: none;
+        }
+
+        .section ul li {
+            margin: 10px 0;
+        }
+
+        .btn {
+            padding: 10px 15px;
+            background: linear-gradient(135deg, #34db74, #2a9b5c);
+            color: white;
+            text-decoration: none;
+            border-radius: 5px;
+            transition: all 0.3s ease;
+            display: block;
+            margin: 10px 0;
+            box-shadow: 2px 2px 8px rgba(0, 0, 0, 0.1);
+        }
+
+        .btn:hover {
+            background: linear-gradient(135deg, #2a9b5c, #1e7a45);
+            transform: scale(1.02);
+        }
+
+        iframe {
+            width: 100%;
+            height: 250px;
+            border: none;
+            margin: 10px 0;
+            border-radius: 8px;
+        }
+
+        footer {
+            width: 100%;
+            background-color: #2a3a4a;
+            color: white;
+            text-align: center;
+            padding: 10px;
+            margin-top: 30px;
+            font-size: 0.9rem;
+        }
+
+        /* Mobile Responsive */
+        @media (max-width: 768px) {
+            body {
+                padding: 10px;
+            }
+            
+            header h1 {
+                font-size: 1.5rem;
+            }
+
+            .section {
+                padding: 15px;
+            }
+
+            .section h2 {
+                font-size: 1.2rem;
+            }
+
+            .btn {
+                font-size: 0.9rem;
+                padding: 8px 12px;
+            }
+
+            iframe {
+                height: 200px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1><i class="fas fa-code"></i> Python Programming - 4th Semester</h1>
+        <p>Comprehensive Learning Resources</p>
+    </header>
+
+    <div class="content-container">
+        <!-- Lectures Section -->
+        <div class="section">
+            <h2><i class="fas fa-video"></i> Video Lectures</h2>
+            <ul>
+                <li>
+                    <a href="https://www.youtube.com/watch?v=qYhrd2Lhq0g" class="btn" target="_blank">
+                        <i class="fas fa-play"></i> Lecture 1 - Introduction
+                    </a>
+                    <iframe src="https://www.youtube.com/embed/qYhrd2Lhq0g" title="Python Lecture 1"></iframe>
+                </li>
+                <li>
+                    <a href="https://www.youtube.com/watch?v=_ErI8jHl7nY" class="btn" target="_blank">
+                        <i class="fas fa-play"></i> Lecture 2 - Advanced Concepts
+                    </a>
+                    <iframe src="https://www.youtube.com/embed/_ErI8jHl7nY" title="Python Lecture 2"></iframe>
+                </li>
+                <li>
+                    <h3><i class="fas fa-star"></i> Additional Playlists</h3>
+                    <a href="https://youtu.be/UrsmFxEIp5k" class="btn" target="_blank">
+                        <i class="fas fa-external-link-alt"></i> Core Python Playlist
+                    </a>
+                    <a href="https://youtube.com/playlist?list=PLGjplNEQ1it8-0CmoljS5yeV-GlKSUEt0" class="btn" target="_blank">
+                        <i class="fas fa-external-link-alt"></i> Advanced Python Series
+                    </a>
+                </li>
+            </ul>
+        </div>
+
+        <!-- One-Shot Section -->
+        <div class="section">
+            <h2><i class="fas fa-bolt"></i> Crash Course</h2>
+            <ul>
+                <li>
+                    <a href="https://youtube.com/playlist?list=PL-vEH_IPWrhASO_C0vGyl1vSilNMUg1lT" 
+                       class="btn" 
+                       target="_blank">
+                        <i class="fas fa-rocket"></i> Complete Python One-Shot
+                    </a>
+                </li>
+            </ul>
+        </div>
+
+        <!-- Study Materials -->
+        <div class="section">
+            <h2><i class="fas fa-book-open"></i> Study Resources</h2>
+            <ul>
+                <li>
+                    <a href="https://www.docsansar.com/file-preview/?v=Zm5XTzJDbjBkcGgwbDdEMEt0aWxyQT09OjrSTAuUogA38OBOFalPNKbD" 
+                       class="btn" 
+                       target="_blank">
+                        <i class="fas fa-download"></i> Comprehensive Notes
+                    </a>
+                </li>
+                <li>
+                    <a href="https://drive.google.com/file/d/12LljF3O0VkOMim526tjRuHlOx_b6ReDO/view" 
+                       class="btn" 
+                       target="_blank">
+                        <i class="fas fa-question-circle"></i> Practice MCQs
+                    </a>
+                </li>
+            </ul>
+        </div>
+
+        <!-- PYQs Section -->
+        <div class="section">
+            <h2><i class="fas fa-history"></i> Previous Year Questions</h2>
+            <ul>
+                <li>
+                    <a href="https://www.docsansar.com/file-preview/?v=RW9BVVo5Q0o4NVNvSUZSVDhvdkswdz09OjpmkA76aj21gIpUA1qA%2F7%2By" 
+                       class="btn" 
+                       target="_blank">
+                        <i class="fas fa-file-pdf"></i> PYQ Set 1
+                    </a>
+                </li>
+                <li>
+                    <a href="https://drive.google.com/drive/folders/11VKKZ2rzfxaKetGmbQXeVtUhRCIgYiFd" 
+                       class="btn" 
+                       target="_blank">
+                        <i class="fas fa-folder-open"></i> PYQ Collection
+                    </a>
+                </li>
+                <li>
+                    <a href="https://drive.google.com/file/d/1BmeHU1mln3PTFBvnv_1zrKBonW1i_tOh/view" 
+                       class="btn" 
+                       target="_blank">
+                        <i class="fas fa-archive"></i> Additional PYQs
+                    </a>
+                </li>
+            </ul>
+        </div>
+    </div>
+
+    <footer>
+        <p>&copy; 2025 DIGIEdu Hub | ABHINAV MISHRA CSE 4 SEM GP MOTIHARI | Python Learning Portal</p>
+    </footer>
+
+</body>
+</html>

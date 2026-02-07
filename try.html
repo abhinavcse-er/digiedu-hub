@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>DigiEdu Hub</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Poppins', sans-serif;
+    }
+
+    body {
+      background-color: #f9fbfd;
+      color: #333;
+    }
+
+    header {
+      background-color: #ffffff;
+      box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05);
+      padding: 20px 60px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .logo {
+      font-size: 1.8rem;
+      font-weight: 700;
+      color: #1e1e1e;
+    }
+
+    nav ul {
+      list-style: none;
+      display: flex;
+      gap: 25px;
+    }
+
+    nav ul li a {
+      text-decoration: none;
+      color: #444;
+      font-weight: 500;
+      transition: color 0.3s ease;
+    }
+
+    nav ul li a:hover {
+      color: #007bff;
+    }
+
+    .login-btn {
+      background: #007bff;
+      color: white;
+      padding: 10px 20px;
+      border-radius: 8px;
+      text-decoration: none;
+      font-weight: 600;
+    }
+
+    .hero {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 60px;
+      background-color: #eef6fb;
+      flex-wrap: wrap;
+    }
+
+    .hero-text {
+      flex: 1;
+    }
+
+    .hero h1 {
+      font-size: 2.5rem;
+      font-weight: 700;
+      color: #1c1c1c;
+      margin-bottom: 20px;
+    }
+
+    .hero p {
+      font-size: 1.1rem;
+      color: #555;
+      margin-bottom: 30px;
+    }
+
+    .hero-buttons a {
+      padding: 12px 20px;
+      margin-right: 10px;
+      text-decoration: none;
+      font-weight: 600;
+      border-radius: 6px;
+    }
+
+    .btn-primary {
+      background: #007bff;
+      color: white;
+    }
+
+    .btn-outline {
+      border: 2px solid #007bff;
+      color: #007bff;
+    }
+
+    .hero img {
+      max-width: 400px;
+      flex: 1;
+    }
+
+    .courses {
+      padding: 60px;
+    }
+
+    .courses h2 {
+      font-size: 2rem;
+      margin-bottom: 30px;
+      text-align: center;
+    }
+
+    .course-list {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 20px;
+    }
+
+    .course-card {
+      background: white;
+      padding: 20px;
+      border-radius: 10px;
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+      transition: transform 0.3s;
+    }
+
+    .course-card:hover {
+      transform: translateY(-5px);
+    }
+
+    .course-card h3 {
+      font-size: 1.2rem;
+      margin-bottom: 10px;
+    }
+
+    .course-card p {
+      font-size: 0.95rem;
+      color: #555;
+    }
+
+    .features {
+      background: #ffffff;
+      padding: 60px;
+    }
+
+    .features h2 {
+      text-align: center;
+      margin-bottom: 30px;
+    }
+
+    .feature-list {
+      display: flex;
+      justify-content: space-around;
+      flex-wrap: wrap;
+    }
+
+    .feature-item {
+      flex: 1;
+      padding: 20px;
+      max-width: 250px;
+      text-align: center;
+    }
+
+    .testimonial {
+      background: #eef6fb;
+      padding: 40px;
+      text-align: center;
+      font-style: italic;
+    }
+
+    footer {
+      background-color: #1c1c1c;
+      color: white;
+      text-align: center;
+      padding: 20px;
+    }
+
+    footer a {
+      color: #ddd;
+      margin: 0 10px;
+      text-decoration: none;
+    }
+  </style>
+</head>
+
+<body>
+  <header>
+    <div class="logo">DigiEdu Hub</div>
+    <nav>
+      <ul>
+        <li><a href="#">Home</a></li>
+        <li><a href="#">Courses</a></li>
+        <li><a href="#">About</a></li>
+        <li><a href="#">Blog</a></li>
+      </ul>
+    </nav>
+    <a class="login-btn" href="#">Log in</a>
+  </header>
+
+  <section class="hero">
+    <div class="hero-text">
+      <h1>Master Diploma Skills with Industry-Ready Courses</h1>
+      <p>Join thousands of students learning the smart way.</p>
+      <div class="hero-buttons">
+        <a href="#" class="btn-primary">Browse Courses</a>
+        <a href="#" class="btn-outline">Get Started Free</a>
+      </div>
+    </div>
+    <img src="https://via.placeholder.com/400x300" alt="Learning Illustration">
+  </section>
+
+  <section class="courses">
+    <h2>Popular Courses</h2>
+    <div class="course-list">
+      <div class="course-card">
+        <h3>Computer Science</h3>
+        <p>Jahe Doe • 8 weeks</p>
+        <p>★★★★★</p>
+      </div>
+      <div class="course-card">
+        <h3>Electrical Engineering</h3>
+        <p>John Smith • 12 weeks</p>
+        <p>★★★★★</p>
+      </div>
+      <div class="course-card">
+        <h3>Mechanical Engineering</h3>
+        <p>Sarah Johnson • 19 weeks</p>
+        <p>★★★★★</p>
+      </div>
+      <div class="course-card">
+        <h3>Civil Engineering</h3>
+        <p>Michael Brown • 9 weeks</p>
+        <p>★★★★★</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="features">
+    <h2>Why Choose Us?</h2>
+    <div class="feature-list">
+      <div class="feature-item">Industry-aligned curriculum</div>
+      <div class="feature-item">Certification after completion</div>
+      <div class="feature-item">Practical assignments</div>
+      <div class="feature-item">Mobile-friendly access</div>
+    </div>
+  </section>
+
+  <section class="testimonial">
+    <p>"The courses at DigiEdu Hub are top-notch: The practical assignments really helped me grasp the concepts."</p>
+    <strong>- Sir Sokhana</strong>
+  </section>
+
+  <footer>
+    <p>
+      <a href="#">About Us</a> |
+      <a href="#">Careers</a> |
+      <a href="#">Privacy Policy</a> |
+      <a href="#">Contact</a>
+    </p>
+    <p>&copy; 2025 DigiEdu Hub</p>
+  </footer>
+</body>
+
+</html>
